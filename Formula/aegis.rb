@@ -5,26 +5,26 @@ class Aegis < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/IliasAlmerekov/aegis-shellguard/releases/download/v0.10.1/aegis-macos-aarch64", using: :nounzip
-      sha256 "cf44002a9d521af0f71b460f26da639f7a23d1a4dce643a119cb5a4a64309cb5"
+      url "https://github.com/IliasAlmerekov/aegis-shellguard/releases/download/v0.11.0/aegis-macos-aarch64", using: :nounzip
+      sha256 "cbaca9f32b5ef530d1a1bff1de43146de43d1edb75ef4e4f307db146bea6e5e9"
     else
-      url "https://github.com/IliasAlmerekov/aegis-shellguard/releases/download/v0.10.1/aegis-macos-x86_64", using: :nounzip
-      sha256 "2021be3bc2aaecd50ce7c3e837c696479e367f2b140f760aa0a1dd94b79d33ef"
+      url "https://github.com/IliasAlmerekov/aegis-shellguard/releases/download/v0.11.0/aegis-macos-x86_64", using: :nounzip
+      sha256 "6fbb6d9caf5dbfc30983ceba7828beb7acbc562fe8c664d58abff5a93995598a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/IliasAlmerekov/aegis-shellguard/releases/download/v0.10.1/aegis-linux-aarch64", using: :nounzip
-      sha256 "8c9e84fd2e8d15e78394726ecd9aa40f6b4472c795239549e3de92e200da3033"
+      url "https://github.com/IliasAlmerekov/aegis-shellguard/releases/download/v0.11.0/aegis-linux-aarch64", using: :nounzip
+      sha256 "fd52fe8e90b261b50cedaa4822faaa050f0bd0c299c095930efa60ba39579bbc"
     else
-      url "https://github.com/IliasAlmerekov/aegis-shellguard/releases/download/v0.10.1/aegis-linux-x86_64", using: :nounzip
-      sha256 "4880e436dbefa60597d9da30fde0b43fe3dc7634e88d0e5b6dc129871a683fdf"
+      url "https://github.com/IliasAlmerekov/aegis-shellguard/releases/download/v0.11.0/aegis-linux-x86_64", using: :nounzip
+      sha256 "fd4de0040bf8a57d5962548f4baf5593db816d04f14321a3598b8b926837de6f"
     end
   end
 
   resource "third_party_notices" do
-    url "https://github.com/IliasAlmerekov/aegis-shellguard/releases/download/v0.10.1/THIRD_PARTY_NOTICES.md"
+    url "https://github.com/IliasAlmerekov/aegis-shellguard/releases/download/v0.11.0/THIRD_PARTY_NOTICES.md"
     sha256 "2b15e572af14452a2f5ee2df6e4a80f1b5e05ac94fb6c78590099405bd8545b9"
   end
 
